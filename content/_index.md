@@ -10,7 +10,7 @@ heroCaption = "組合せ論解説サイト"
 {{< stats >}}
 {{< stat value="30+" label="Natori" >}}月刊組合せ論 Natori の記事は 30 記事以上あります。{{< /stat >}}
 {{< stat value="2026" label="Research" >}}最先端の研究成果も紹介します。{{< /stat >}}
-{{< stat value="3300+" label="Articles" >}}手元にある組合せ論の論文数です。なおほとんど読めていません。{{< /stat >}}
+{{< stat value="3500+" label="Articles" >}}手元にある組合せ論の論文数です。なおほとんど読めていません。{{< /stat >}}
 {{< /stats >}}
 
 {{< feature-grid >}}

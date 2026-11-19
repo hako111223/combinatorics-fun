@@ -16,13 +16,13 @@ title = "組合せ論、楽しい！"
 
 [params.author]
   name = "箱星"
+  email = "contact@hakoboshi.pink"
   image = "images/logo.png"
+#   imageQuality = 96
   headline = "組合せ論大好き"
   bio = "のんびり暮らしたい。"
-#   email = "youremail@example.com"
-#   imageQuality = 96
   links = [
-#     { email = "mailto:hello@your_domain.com" },
+     { email = "mailto:contact@hakoboshi.pink" },
      { link = "https://lit.link/hakoboshi" },
 #     { amazon = "https://www.amazon.com/hz/wishlist/ls/wishlist-id" },
 #     { apple = "https://www.apple.com" },
@@ -30,6 +30,7 @@ title = "組合せ論、楽しい！"
      { bluesky = "https://bsky.app/profile/hakoboshi.pink" },
 #     { chess-com = "https://www.chess.com/member/username" },
 #     { codepen = "https://codepen.io/username" },
+#     { credly = "https://www.credly.com/users/username/badges/credly" },
 #     { dev = "https://dev.to/username" },
 #     { discord = "https://discord.gg/invitecode" },
 #     { dribbble = "https://dribbble.com/username" },
