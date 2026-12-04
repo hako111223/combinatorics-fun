@@ -38,3 +38,4 @@ title = "数学記事"
 
 - [すべての定理は組合せ論的に証明すべきである](./all-theorems-combinatorially/) : さまざまな定理の組合せ論的証明を扱います。
 - [エルデシュの単位距離問題](./unit-distance-problem/) : 大きな進展のあったエルデシュの unit distance problem の紹介です。
+- [RSK 対応と表現論で気持ちよくなりたい！](./rsk-rep/) : mixi2 for math Advent Calendar 2026 の 4 日目の記事です。
